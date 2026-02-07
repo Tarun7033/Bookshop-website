@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Basics - Book Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="bg-dark text-white py-4">
+        <div class="container">
+            <h1>Book Details</h1>
+            <p class="lead">Learn more about this book</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">📚 BookNook</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="signin.html">Sign In</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-light btn-sm ms-auto" onclick="toggleTheme()">🌙 Theme</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-md-5">
+                <img src="images/book3.jpg" 
+                     class="img-fluid rounded shadow" 
+                      style="max-height: 400px; object-fit: contain;"
+                     alt="Web Design Basics book cover">
+            </div>
+            <div class="col-md-7">
+                <h2>Web Design Basics</h2>
+                <p class="lead">HTML, CSS & JavaScript for beginners</p>
+                
+                <div class="mb-4">
+                    <h4 class="text-danger">$29.00</h4>
+                   <a href="contact.html" class="btn btn-success btn-lg">Order Now</a>
+
+                    <a href="index.html" class="btn btn-outline-secondary">Back to Home</a>
+                </div>
+                
+                <h4>Description</h4>
+                <p>This book introduces the fundamentals of web development using
+                HTML, CSS, and JavaScript. Ideal for beginners who want to build
+                modern and responsive websites from scratch.</p>
+                
+                <h4 class="mt-4">Details</h4>
+                <ul>
+                    <li><strong>Author:</strong> Navin Ramgoolam</li>
+                    <li><strong>Pages:</strong> 300</li>
+                    <li><strong>Publisher:</strong> Tech Press</li>
+                    <li><strong>ISBN:</strong> 528-1284067890</li>
+                </ul>
+                
+                <div class="alert alert-info mt-4">
+                    <h5>Delivery Information</h5>
+                    <p>Free delivery on orders over $50</p>
+                    <p>Standard delivery: 3-5 business days</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>BookNook</h5>
+                    <p>Your favorite online bookshop</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <p>
+                        <a href="index.html" class="text-white">Home</a><br>
+                        <a href="categories.html" class="text-white">Categories</a><br>
+                        <a href="contact.html" class="text-white">Contact</a>
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>
+                        123 Book Street<br>
+                        Rose Hill<br>
+                        info@booknook.com
+                    </p>
+                </div>
+            </div>
+            <p class="text-center mt-3 mb-0">&copy; 2026 BookNook</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

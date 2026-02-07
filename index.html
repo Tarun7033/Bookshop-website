@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookshop - Home</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* Internal CSS */
+        .hero-title {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+       
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="hero-title">Welcome to My Bookshop</h1> 
+            <p class="lead">Your favorite books at the best prices</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">📚 BookNook</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+                    
+                        
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="signin.html">Sign In</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-light btn-sm ms-auto" onclick="toggleTheme()">🌙 Theme</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <h2 class="text-center mb-4">Best Books Available</h2>
+        
+        <!-- Book Cards -->
+        <div class="row">
+            <!-- Book 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 book-card">
+                    <img src="images/book1.jpg" 
+                         class="card-img-top" 
+                         alt="The Art of Coding book cover"
+                         style="height: 250px; object-fit: contain; padding: 15px;">
+                    <div class="card-body">
+                        <h5 class="card-title">The Art of Coding</h5>
+                        <p class="card-text">A beginner-friendly guide to programming. Perfect for students.</p>
+                        <p class="price">$25.00</p>
+                        <a href="book1.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Book 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 book-card">
+                    <img src="images/book2.jpg" 
+                         class="card-img-top" 
+                         alt="Java Made Easy book cover"
+                         style="height: 250px; object-fit: contain; padding: 15px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Java Made Easy</h5>
+                        <p class="card-text">Learn Java step by step with practical examples.</p>
+                        <p class="price">$30.00</p>
+                        <a href="book2.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Book 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 book-card">
+                    <img src="images/book3.jpg" 
+                         class="card-img-top" 
+                         alt="Web Design Basics book cover"
+                         style="height: 250px; object-fit: contain; padding: 15px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Web Design Basics</h5>
+                        <p class="card-text">HTML, CSS & JavaScript for beginners.</p>
+                        <p class="price">$28.00</p>
+                        <a href="book3.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Book 4 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 book-card">
+                    <img src="images/book4.jpg" 
+                         class="card-img-top" 
+                         alt="Think and Grow Rich book cover"
+                         style="height: 250px; object-fit: contain; padding: 15px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Think and Grow Rich</h5>
+                        <p class="card-text">Classic book on mindset, success, and personal achievement.</p>
+                        <p class="price">$22.00</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Book 5 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 book-card">
+                    <img src="images/book5.jpg" 
+                         class="card-img-top" 
+                         alt="The Power of Habit book cover"
+                         style="height: 250px; object-fit: contain; padding: 15px;">
+                    <div class="card-body">
+                        <h5 class="card-title">The Power of Habit</h5>
+                        <p class="card-text">Learn how habits work and how to change them effectively.</p>
+                        <p class="price">$26.00</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Book 6 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 book-card">
+                    <img src="images/book6.jpg" 
+                         class="card-img-top" 
+                         alt="Atomic Habits book cover"
+                         style="height: 250px; object-fit: contain; padding: 15px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Atomic Habits</h5>
+                        <p class="card-text">Small changes, remarkable results — build better habits daily.</p>
+                        <p class="price">$35.00</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Lists Section -->
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <h3>Top 3 Programming Books</h3>
+                <ol>
+                    <li>The Art of Coding
+                        <ul>
+                            <li>Beginner Level</li>
+                            <li>320 pages</li>
+                        </ul>
+                    </li>
+                    <li>Java Made Easy</li>
+                    <li>Web Design Basics</li>
+                </ol>
+            </div>
+            
+            <div class="col-md-6">
+                <h3>Book Categories</h3>
+                <ul>
+                    <li>Programming</li>
+                    <li>Self-improvement</li>
+                   
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Testimonials -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="text-center mb-4">What Readers Say</h3>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p>"Great selection and prices!"</p>
+                                <p class="text-muted">- Sarah Johnson</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p>"Fast delivery, excellent service."</p>
+                                <p class="text-muted">- Mike Smith</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <p>"Best online bookshop I've used."</p>
+                                <p class="text-muted">- Emma Davis</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>BookNook</h5>
+                    <p>Your favorite online bookshop</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <p>
+                        <a href="index.html" class="text-white">Home</a><br>
+                        <a href="categories.html" class="text-white">Categories</a><br>
+                        <a href="contact.html" class="text-white">Contact</a>
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>
+                        123 Book Street<br>
+                        Rose Hill<br>
+                        info@booknook.com
+                    </p>
+                </div>
+            </div>
+            <p class="text-center mt-3 mb-0">&copy; 2026 BookNook</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Categories - My Bookshop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="bg-dark text-white py-4">
+        <div class="container">
+            <h1>Book Categories</h1>
+            <p class="lead">Browse by genre</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">📚 BookNook</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="categories.html">Categories</a>
+                    </li>
+                    
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="signin.html">Sign In</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-light btn-sm ms-auto" onclick="toggleTheme()">🌙 Theme</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <!-- Search Bar -->
+        <div class="row mb-4">
+            <div class="col-md-8 mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Search books..." id="searchInput">
+                    <button class="btn btn-primary" onclick="filterBooks()">Search</button>
+                </div>
+            </div>
+        </div>
+
+         <!-- Categories -->
+<div class="row g-4">
+
+    <!-- Programming -->
+    <div class="col-md-6">
+        <h3 class="mb-3">Programming</h3>
+
+        <div class="card mb-3">
+            <img src="images/book1.jpg" class="card-img-top category-img" alt="The Art of Coding">
+            <div class="card-body">
+                <h5 class="card-title">The Art of Coding</h5>
+                <p class="price mb-2">$25.00</p>
+                <a href="book1.html" class="btn btn-primary">View Details</a>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <img src="images/book2.jpg" class="card-img-top category-img" alt="Java Made Easy">
+            <div class="card-body">
+                <h5 class="card-title">Java Made Easy</h5>
+                <p class="price mb-2">$30.00</p>
+                <a href="book2.html" class="btn btn-primary">View Details</a>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <img src="images/book3.jpg" class="card-img-top category-img" alt="Web Design Basics">
+            <div class="card-body">
+                <h5 class="card-title">Web Design Basics</h5>
+                <p class="price mb-2">$28.00</p>
+                <a href="book3.html" class="btn btn-primary">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Self-Improvement -->
+    <div class="col-md-6">
+        <h3 class="mb-3">Self-Improvement</h3>
+
+        <div class="card mb-3">
+            <img src="images/book4.jpg" class="card-img-top category-img" alt="Think and Grow Rich">
+            <div class="card-body">
+                <h5 class="card-title">Think and Grow Rich</h5>
+                <p class="price mb-2">$20.00</p>
+                <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <img src="images/book5.jpg" class="card-img-top category-img" alt="The Power of Habit">
+            <div class="card-body">
+                <h5 class="card-title">The Power of Habit</h5>
+                <p class="price mb-2">$23.00</p>
+                <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <img src="images/book6.jpg" class="card-img-top category-img" alt="Atomic Habits">
+            <div class="card-body">
+                <h5 class="card-title">Atomic Habits</h5>
+                <p class="price mb-2">$24.00</p>
+                <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+        </div>
+    </div>
+
+</div> 
+
+
+             <!-- Table with rowspan/colspan -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3>Book Ratings Table</h3>
+                <table class="table table-bordered">
+                    <thead class="table-dark">
+                        <tr>
+                            <th rowspan="2">Category</th>
+                            <th rowspan="2">Book Title</th>
+                            <th colspan="2">Ratings</th>
+                        </tr>
+                        <tr>
+                            <th>Readers</th>
+                            <th>Experts</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Programming</td>
+                            <td>The Art of Coding</td>
+                            <td>4.5/5</td>
+                            <td>4.8/5</td>
+                        </tr>
+                        <tr>
+                            <td>Programming</td>
+                            <td>Java Made Easy</td>
+                            <td>4.3/5</td>
+                            <td>4.5/5</td>
+                        </tr>
+                        <tr>
+                            <td>Programming</td>
+                            <td>Web Design Basics</td>
+                            <td>4.4/5</td>
+                            <td>4.6/5</td>
+                        </tr>
+                        <tr>
+                            <td>Self-Improvement</td>
+                            <td>Atomic Habits</td>
+                            <td colspan="2">4.8/5</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>BookNook</h5>
+                    <p>Your favorite online bookshop</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <p>
+                        <a href="index.html" class="text-white">Home</a><br>
+                        <a href="categories.html" class="text-white">Categories</a><br>
+                        <a href="contact.html" class="text-white">Contact</a>
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>
+                        123 Book Street<br>
+                        Rose Hill<br>
+                        info@booknook.com
+                    </p>
+                </div>
+            </div>
+            <p class="text-center mt-3 mb-0">&copy; 2026 BookNook</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
